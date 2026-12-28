@@ -11,7 +11,7 @@ const departments = [
       { label: "마약향정폐기량", href: "https://drug-disposal-calculator.hidoi.workers.dev/", repo: "drug-disposal-calculator", updatedAt: "2026-09-24T16:16:48+09:00" },
       { label: "산제리스트", href: "https://powderlist.pages.dev", repo: "powderlist", updatedAt: "2026-11-10T19:04:11+09:00" },
       { label: "병동월통계", href: "https://reportinp.hidoi.workers.dev/", repo: "report_inp", updatedAt: "2026-09-21T11:44:00+09:00" },
-      { label: "재고분석", href: "https://drug-stock-analyzer.pages.dev", repo: "drug-stock-analyzer", updatedAt: "2026-11-28T12:19:06+09:00" },
+      { label: "재고분석", href: "https://surplus-drugs.pages.dev/#stock", repo: "surplus-drugs", updatedAt: "2026-12-28T15:08:31+09:00" },
       { label: "코드날짜계산기", href: "https://pharm-date-calculator.pages.dev", repo: "pharm-date-calculator", updatedAt: "2026-11-28T12:14:52+09:00" },
       { label: "약품리스트편집기", href: "https://drugmap-editor.pages.dev/", repo: "drugmap-editor", updatedAt: "2026-11-28T12:15:07+09:00" },
       { label: "ATC 퀴즈", href: "https://drugmap-editor.pages.dev/quiz", repo: "drugmap-editor", updatedAt: "2026-11-28T12:38:00+09:00" },
