@@ -9,8 +9,8 @@
   --line-strong: #191F28;
   --ink-1: #191F28;
   --ink-2: #333D4B;
-  --ink-3: #6B7684;
-  --ink-4: #8B95A1;
+  --ink-3: #4E5968;
+  --ink-4: #5F6B7A;
   --blue: #3182F6;
   --blue-weak: #E8F3FF;
   --blue-ink: #1B64DA;
@@ -31,8 +31,8 @@
     --line-strong: #E5E8EB;
     --ink-1: #F2F4F6;
     --ink-2: #D1D6DB;
-    --ink-3: #8B95A1;
-    --ink-4: #6B7684;
+    --ink-3: #9EA8B3;
+    --ink-4: #8B95A1;
     --blue: #3182F6;
     --blue-weak: rgba(49, 130, 246, 0.16);
     --blue-ink: #64A8FF;
@@ -48,8 +48,8 @@
   --line-strong: #E5E8EB;
   --ink-1: #F2F4F6;
   --ink-2: #D1D6DB;
-  --ink-3: #8B95A1;
-  --ink-4: #6B7684;
+  --ink-3: #9EA8B3;
+  --ink-4: #8B95A1;
   --blue: #3182F6;
   --blue-weak: rgba(49, 130, 246, 0.16);
   --blue-ink: #64A8FF;
@@ -300,13 +300,27 @@ main {
   gap: 8px;
   padding: 13px 10px;
   margin: 0 -10px;
+  position: relative;
   border-radius: var(--r-sm);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid transparent;
   font-size: 15.5px;
   font-weight: 600;
   color: var(--ink-1);
   transition: background 0.14s, color 0.14s, padding-left 0.14s, border-color 0.14s;
 }
+/* 밑줄은 모서리 곡선을 따라 휘지 않게 따로 그린다 (글자·부서 줄과 끝을 맞춤) */
+.portal-link::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: -1px;
+  height: 1px;
+  background: var(--line);
+  transition: opacity 0.14s;
+}
+.portal-link:hover::after,
+.portal-link.is-hit::after { opacity: 0; }
 .portal-link:hover {
   background: var(--surface-hover);
   color: var(--blue-ink);
@@ -464,6 +478,7 @@ main {
   margin: 0;
   border-bottom: 0;
 }
+.chip-wrap .portal-link::after { content: none; }
 .chip-del {
   display: none;
   border: 0;
@@ -558,6 +573,7 @@ main {
     margin: 0 -6px;
     font-size: 14.5px;
   }
+  .portal-link::after { left: 6px; right: 6px; }
   .portal-link-arrow { opacity: 0.55; }
   .personal-links { grid-template-columns: 1fr; }
   .personal-add { flex-direction: column; }
