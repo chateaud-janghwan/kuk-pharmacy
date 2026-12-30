@@ -16,7 +16,6 @@ const departments = [
       { label: "ATC 퀴즈", href: "https://drugmap-editor.pages.dev/quiz", repo: "drugmap-editor", updatedAt: "2026-11-28T12:38:00+09:00" },
       { label: "약물치료학", href: "https://pharmacotherapy.hidoi.workers.dev/", repo: "pharmacotherapy", updatedAt: "2026-11-30T23:30:00+09:00" },
       { label: "복약지도문제작", href: "https://chemo-guide.pages.dev/", repo: "chemo-guide", updatedAt: "2026-11-26T19:15:49+09:00" },
-      { label: "상비품체커", href: "https://sangbipum-checklist.pages.dev" },
       { label: "재고2관리", href: "https://surplus-drugs.pages.dev", repo: "surplus-drugs", updatedAt: "2026-11-26T13:26:06+09:00" },
     ],
   },
