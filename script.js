@@ -28,6 +28,7 @@ const infoDepartment = {
     { label: "신약변경알림", href: "https://pharmacy-notification.pages.dev/", repo: "pharmacy_notification", updatedAt: "2026-11-26T13:34:55+09:00" },
     { label: "코드유효성확인", href: "https://drug-code-validator.pages.dev", repo: "drug-code-validator", updatedAt: "2026-10-03T13:46:42+09:00" },
     { label: "약품코드통계", href: "https://drugcode-stats.pages.dev/", repo: "drugcode-stats", updatedAt: "2026-09-24T16:18:23+09:00" },
+    { label: "건국정보원", href: "https://kunkuk-info.pages.dev/", repo: "kunkuk-info", updatedAt: "2027-01-02T15:03:00+09:00" },
   ],
 };
 
